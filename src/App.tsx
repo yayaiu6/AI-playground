@@ -197,7 +197,7 @@ function ProjectVisual({ type }: { type: 'verto' | 'scan' | 'doc' | 'ats' | 'lah
           <span className="verto-preview__link"><i /><i /><i /></span>
           <div className="verto-preview__text">
             <div className="verto-preview__word-row">
-              <span className="verto-preview__word" lang="ar" dir="rtl">النص</span>
+              <span className="verto-preview__word">Transcript</span>
               <i className="verto-preview__caret" />
             </div>
             <span className="verto-preview__skeleton" />
