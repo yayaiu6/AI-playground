@@ -289,17 +289,40 @@ h3{font-size:1.05rem;line-height:1.5}
 .project-card--lahzi .lahzi-preview__topline i{display:block;width:6px;height:6px;min-width:6px;border-radius:50%;background:#36d6d0;box-shadow:0 0 9px #36d6d066}
 .project-card--lahzi .lahzi-visual{margin:0!important}
 .project-card--verto .project-card-art{width:100%;padding:1rem 1rem 0}
-.project-card--verto .project-preview--verto{display:flex;width:100%;height:11.75rem;min-height:11.75rem;flex-direction:column;justify-content:space-between;overflow:hidden;margin:0;padding:.9rem 1rem .75rem;border:1px solid var(--line);border-radius:.7rem;background:radial-gradient(ellipse at 50% 65%,rgba(47,140,255,.08),transparent 60%),#0e1017;direction:ltr}
+.project-card--verto .project-preview--verto{display:flex;width:100%;height:11.75rem;min-height:11.75rem;flex-direction:column;justify-content:space-between;gap:.5rem;overflow:hidden;margin:0;padding:.85rem 1rem .7rem;border:1px solid var(--line);border-radius:.7rem;background:radial-gradient(ellipse at 50% 55%,rgba(47,140,255,.1),transparent 62%),#0e1017;direction:ltr}
 .project-card--verto .verto-preview__topline{display:flex;align-items:center;justify-content:space-between;gap:.75rem;color:var(--subtle);font-family:Inter,"Segoe UI",sans-serif;font-size:.58rem;font-weight:600;letter-spacing:.055em;white-space:nowrap}
 .project-card--verto .verto-preview__live{display:inline-flex;align-items:center;gap:.45rem;color:var(--muted)}
-.project-card--verto .verto-preview__live>span{width:6px;height:6px;border-radius:50%;background:#36d6d0;box-shadow:0 0 8px #36d6d066}
-.project-card--verto .verto-preview__wave{display:flex;min-width:0;height:42px;align-items:center;justify-content:center;gap:3px}
-.project-card--verto .verto-preview__wave span{display:block;width:2px;flex:0 0 2px;height:18px;border-radius:99px;background:linear-gradient(to top,rgba(54,214,208,.52),rgba(47,140,255,.88));opacity:.78;transform:scaleY(.35);transform-origin:center;animation:waveform 1.2s ease-in-out infinite}
-.project-card--verto .verto-preview__wave span:nth-child(3n){height:28px;animation-delay:.12s}.project-card--verto .verto-preview__wave span:nth-child(4n){height:14px;animation-delay:.2s}.project-card--verto .verto-preview__wave span:nth-child(5n){height:32px;animation-delay:.28s}.project-card--verto .verto-preview__wave span:nth-child(2n){height:22px;animation-delay:.08s}.project-card--verto .verto-preview__wave span:nth-child(7n){height:10px;animation-delay:.34s}
-.project-card--verto .verto-preview__result{display:grid;gap:.28rem;min-width:0;padding:.48rem .65rem;border:1px solid rgba(54,214,208,.2);border-radius:.55rem;background:rgba(54,214,208,.06);direction:ltr}
-.project-card--verto .verto-preview__label{color:var(--subtle);font-family:Inter,"Segoe UI",sans-serif;font-size:.5rem;font-weight:700;letter-spacing:.08em}
-.project-card--verto .verto-preview__result p{margin:0;overflow:hidden;color:var(--text);font-size:.72rem;line-height:1.5;text-align:start;text-overflow:ellipsis;white-space:nowrap}
+.project-card--verto .verto-preview__live>span{width:6px;height:6px;flex:0 0 auto;border-radius:50%;background:#36d6d0;box-shadow:0 0 8px #36d6d066}
+.project-card--verto .verto-preview__stage{display:flex;flex:1 1 auto;min-height:0;align-items:center;justify-content:center;gap:.4rem;direction:ltr}
+.project-card--verto .verto-preview__audio{display:flex;flex:0 0 auto;align-items:center;justify-content:center;gap:2.5px;height:3.4rem;padding:.35rem .6rem;border:1px solid rgba(54,214,208,.2);border-radius:.6rem;background:rgba(54,214,208,.05)}
+.project-card--verto .verto-preview__bar{display:block;width:2.5px;flex:0 0 2.5px;border-radius:99px;background:linear-gradient(to top,rgba(54,214,208,.55),rgba(47,140,255,.95));opacity:.85;transform:scaleY(.35);transform-origin:center}
+.project-card--verto .verto-preview__link{display:flex;flex:0 0 auto;align-items:center;gap:3px}
+.project-card--verto .verto-preview__link i{display:block;width:4px;height:4px;border-radius:50%;background:#9ed0ff;opacity:.25}
+.project-card--verto .verto-preview__chip{position:relative;display:grid;flex:0 0 auto;width:3.6rem;height:3.6rem;place-content:center;gap:.08rem;border:1px solid rgba(47,140,255,.45);border-radius:.85rem;background:linear-gradient(145deg,rgba(47,140,255,.24),rgba(54,214,208,.08));box-shadow:0 0 0 3px rgba(47,140,255,.06),inset 0 1px 0 rgba(255,255,255,.08);text-align:center}
+.project-card--verto .verto-preview__chip::after{content:"";position:absolute;inset:-.35rem;border:1px solid rgba(54,214,208,.4);border-radius:1.05rem;opacity:0}
+.project-card--verto .verto-preview__chip strong{color:#dceaff;font-family:Inter,"Segoe UI",sans-serif;font-size:.76rem;font-weight:700;letter-spacing:.08em;line-height:1}
+.project-card--verto .verto-preview__chip small{color:#8fe6e1;font-family:Inter,"Segoe UI",sans-serif;font-size:.44rem;font-weight:700;letter-spacing:.1em;line-height:1}
+.project-card--verto .verto-preview__text{display:flex;flex:1 1 auto;min-width:0;max-width:8.6rem;flex-direction:column;justify-content:center;gap:.45rem;padding:.5rem .6rem;border:1px solid rgba(54,214,208,.2);border-radius:.6rem;background:rgba(54,214,208,.05)}
+.project-card--verto .verto-preview__word-row{display:flex;align-items:center;gap:3px;direction:rtl}
+.project-card--verto .verto-preview__word{color:var(--text);font-family:"IBM Plex Sans Arabic","FF Yaseer",sans-serif;font-size:.92rem;font-weight:600;line-height:1.3;opacity:0}
+.project-card--verto .verto-preview__caret{display:block;width:2px;height:.95rem;border-radius:1px;background:#36d6d0}
+.project-card--verto .verto-preview__skeleton{display:block;align-self:flex-end;width:78%;height:4px;border-radius:99px;background:linear-gradient(90deg,rgba(47,140,255,.3),rgba(54,214,208,.55));transform:scaleX(0);transform-origin:right}
 .project-card--verto .verto-preview__caption{display:flex;align-items:center;justify-content:center;gap:.5rem;color:var(--subtle);font-family:Inter,"Segoe UI",sans-serif;font-size:.58rem;letter-spacing:.035em}
 .project-card--verto .verto-preview__caption i{width:2px;height:2px;border-radius:50%;background:var(--color-primary)}
+.project-card--verto .project-visual.is-visible .verto-preview__bar{animation:waveform 1.1s ease-in-out infinite}
+.project-card--verto .project-visual.is-visible .verto-preview__link i{animation:verto-pulse 1.5s ease-in-out infinite}
+.project-card--verto .project-visual.is-visible .verto-preview__link i:nth-child(2){animation-delay:.18s}
+.project-card--verto .project-visual.is-visible .verto-preview__link i:nth-child(3){animation-delay:.36s}
+.project-card--verto .project-visual.is-visible .verto-preview__chip{animation:verto-chip 2.6s ease-in-out infinite}
+.project-card--verto .project-visual.is-visible .verto-preview__chip::after{animation:verto-ring 2.6s ease-out infinite}
+.project-card--verto .project-visual.is-visible .verto-preview__word{animation:verto-word 2.8s ease-in-out infinite}
+.project-card--verto .project-visual.is-visible .verto-preview__caret{animation:verto-caret .9s steps(1) infinite}
+.project-card--verto .project-visual.is-visible .verto-preview__skeleton{animation:verto-skeleton 2.8s ease-in-out infinite}
 @media(max-width:640px){.project-card--verto .project-card-art{padding:.75rem .75rem 0}.project-card--verto .project-preview--verto{height:10.9rem;min-height:10.9rem}}
-@media(prefers-reduced-motion:reduce){.project-card--verto .verto-preview__wave span{animation:none}}
+@media(prefers-reduced-motion:reduce){.project-card--verto .verto-preview__bar,.project-card--verto .verto-preview__link i{animation:none!important}.project-card--verto .verto-preview__word{opacity:1}.project-card--verto .verto-preview__skeleton{transform:scaleX(1)}}
+@keyframes verto-pulse{0%,100%{opacity:.2;transform:scale(.85)}50%{opacity:1;transform:scale(1.15)}}
+@keyframes verto-chip{0%,100%{box-shadow:0 0 0 3px rgba(47,140,255,.06),inset 0 1px 0 rgba(255,255,255,.08)}50%{box-shadow:0 0 0 5px rgba(54,214,208,.1),0 0 18px rgba(47,140,255,.28),inset 0 1px 0 rgba(255,255,255,.08)}}
+@keyframes verto-ring{0%{opacity:.55;transform:scale(.92)}70%,100%{opacity:0;transform:scale(1.15)}}
+@keyframes verto-word{0%{opacity:0;transform:translateY(3px)}22%,80%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(0)}}
+@keyframes verto-skeleton{0%{transform:scaleX(0);opacity:.3}45%,85%{transform:scaleX(1);opacity:1}100%{transform:scaleX(1);opacity:0}}
+@keyframes verto-caret{0%,49%{opacity:1}50%,100%{opacity:0}}

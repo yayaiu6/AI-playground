@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState, lazy, Suspense, useCallback } from 'react'
 import { animate } from 'animejs'
 import {
-  Mail, Bot, Mic, PieChart, ImageIcon, Menu, X,
+  Mail, Mic, PieChart, Menu, X,
   GraduationCap, FileText, UserCheck,
   Store, Users, Building2, ArrowRight, Scale, ArrowUpRight,
 } from 'lucide-react'
@@ -66,13 +66,6 @@ function WhatsappIcon({ className }: { className?: string }) {
 }
 
 /* ── Data ──────────────────────────────────────────────────────────────── */
-const services = [
-  { icon: Bot, title: 'Custom Chatbots', desc: 'Intelligent customer service bots trained on your company knowledge base.' },
-  { icon: Mic, title: 'Voice & Audio AI', desc: 'Text-to-speech and audio transcription in multiple languages.' },
-  { icon: PieChart, title: 'Data Analysis', desc: 'Find patterns, generate charts, and get actionable business insights.' },
-  { icon: ImageIcon, title: 'AI Image Generation', desc: 'Create custom visuals, product mockups, and artistic assets from text.' },
-]
-
 const projects = [
   {
     icon: Store,
@@ -183,24 +176,35 @@ function ProjectVisual({ type }: { type: 'verto' | 'scan' | 'doc' | 'ats' | 'lah
     return (
       <div ref={previewRef} className="project-preview project-preview--verto" aria-hidden="true">
         <div className="verto-preview__topline">
-          <span className="verto-preview__live"><span /> On-device transcription</span>
-          <span className="verto-preview__mode">AR · INT8</span>
+          <span className="verto-preview__live"><span /> Speech to text</span>
+          <span className="verto-preview__mode">AR · EN · INT8</span>
         </div>
-        <div className="verto-preview__wave" aria-hidden="true">
-          {Array.from({ length: 29 }).map((_, i) => (
-            <span
-              key={i}
-              className="preview-wave-bar"
-              style={{ height: `${8 + Math.abs(Math.sin(i * 0.62)) * 22}px`, animationDelay: `${i * 0.04}s` }}
-            />
-          ))}
-        </div>
-        <div className="verto-preview__result">
-          <span className="verto-preview__label">TRANSCRIPT</span>
-          <p lang="ar" dir="rtl">التفريغ بيحصل على جهازك</p>
+        <div className="verto-preview__stage">
+          <div className="verto-preview__audio">
+            {Array.from({ length: 11 }).map((_, i) => (
+              <span
+                key={i}
+                className="verto-preview__bar"
+                style={{ height: `${8 + Math.abs(Math.sin(i * 0.72)) * 20}px`, animationDelay: `${i * 0.06}s` }}
+              />
+            ))}
+          </div>
+          <span className="verto-preview__link"><i /><i /><i /></span>
+          <div className="verto-preview__chip">
+            <strong>ASR</strong>
+            <small>INT8</small>
+          </div>
+          <span className="verto-preview__link"><i /><i /><i /></span>
+          <div className="verto-preview__text">
+            <div className="verto-preview__word-row">
+              <span className="verto-preview__word" lang="ar" dir="rtl">النص</span>
+              <i className="verto-preview__caret" />
+            </div>
+            <span className="verto-preview__skeleton" />
+          </div>
         </div>
         <div className="verto-preview__caption">
-          <span>Record</span><i /><span>Transcribe</span><i /><span>Private</span>
+          <span>Speech</span><i /><span>On-device model</span><i /><span>Text</span>
         </div>
       </div>
     )
@@ -350,7 +354,6 @@ function App() {
               { label: 'About', href: '#about' },
               { label: 'Work', href: '#projects' },
               { label: 'Contributions', href: '#contributions' },
-              { label: 'Expertise', href: '#expertise' },
               { label: 'Contact', href: '#contact' },
               ].map((link) => (
                 <a
@@ -413,18 +416,9 @@ function App() {
             <div className="hero-layout">
               <div>
                 <div>
-                  <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-primary/[0.09] border border-primary/20 mb-6">
-                    <div className="w-1.5 h-1.5 rounded-full bg-primary" />
-                    <span className="text-xs font-semibold text-primary tracking-wide">
-                      AI / MLOps Engineer
-                    </span>
-                  </div>
-                </div>
-
-                <div>
                   <h1 className="text-[2.55rem] sm:text-5xl lg:text-[3.55rem] leading-[1.08] font-semibold text-[var(--text)] tracking-[-0.045em] mb-5 max-w-[15ch]">
-                    I build intelligent systems that solve{' '}
-                    <span className="text-primary">real problems</span>
+                    We leverage AI capabilities to build{' '}
+                    <span className="text-primary">practical systems</span>
                   </h1>
                 </div>
 
@@ -515,44 +509,6 @@ function App() {
                   ))}
                 </div>
               </div>
-            </div>
-          </div>
-        </section>
-
-        {/* ── Expertise ─────────────────────────────────────────────────── */}
-        <section id="expertise" className="section">
-          <div className="section-wrap">
-            <FadeUp>
-              <span className="inline-block px-3 py-1 rounded-full bg-primary/[0.07] text-primary text-xs font-semibold tracking-wide mb-5">
-                Expertise
-              </span>
-            </FadeUp>
-            <FadeUp delay={80}>
-              <h2 className="text-3xl sm:text-4xl font-bold text-[var(--text)] tracking-tight mb-10">
-                What I build
-              </h2>
-            </FadeUp>
-
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-              {services.map((svc, i) => (
-                <ScaleIn key={svc.title} delay={i * 70}>
-                <div className="service-card group rounded-xl border border-[var(--border)] bg-[var(--bg-card)] hover:border-primary/30 hover:bg-[#191a24] transition-all duration-300 hover:-translate-y-0.5">
-                    <div className="flex items-start gap-4">
-                      <div className="w-10 h-10 flex items-center justify-center bg-primary/[0.07] rounded-xl shrink-0">
-                        <svc.icon className="w-5 h-5 text-primary" />
-                      </div>
-                      <div>
-                        <h3 className="text-[15px] font-bold text-[var(--text)] mb-1">
-                          {svc.title}
-                        </h3>
-                        <p className="text-[var(--text-muted)] text-sm leading-relaxed">
-                          {svc.desc}
-                        </p>
-                      </div>
-                    </div>
-                  </div>
-                </ScaleIn>
-              ))}
             </div>
           </div>
         </section>
@@ -681,7 +637,7 @@ function App() {
                     <strong>42</strong><span>Commits</span>
                   </div>
                   <div className="contribution-stat">
-                    <strong>140</strong><span>GitHub stars</span>
+                    <strong>160</strong><span>GitHub stars</span>
                   </div>
                   <div className="contribution-stat">
                     <strong>15</strong><span>Forks</span>
