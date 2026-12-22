@@ -288,20 +288,18 @@ h3{font-size:1.05rem;line-height:1.5}
 .project-card--lahzi .lahzi-preview__topline span:first-child{gap:.45rem}
 .project-card--lahzi .lahzi-preview__topline i{display:block;width:6px;height:6px;min-width:6px;border-radius:50%;background:#36d6d0;box-shadow:0 0 9px #36d6d066}
 .project-card--lahzi .lahzi-visual{margin:0!important}
-.project-card--tutor .project-card-art{width:100%;padding:1rem 1rem 0}
-.project-card--tutor .project-preview--voice{display:flex;width:100%;height:11.75rem;min-height:11.75rem;flex-direction:column;justify-content:space-between;overflow:hidden;margin:0;padding:.9rem 1rem .75rem;border:1px solid var(--line);border-radius:.7rem;background:radial-gradient(ellipse at 50% 65%,rgba(47,140,255,.08),transparent 60%),#0e1017;direction:ltr}
-.project-card--tutor .voice-preview__topline{display:flex;align-items:center;justify-content:space-between;gap:.75rem;color:var(--subtle);font-family:Inter,"Segoe UI",sans-serif;font-size:.58rem;font-weight:600;letter-spacing:.055em;white-space:nowrap}
-.project-card--tutor .voice-preview__live{display:inline-flex;align-items:center;gap:.45rem;color:var(--muted)}
-.project-card--tutor .voice-preview__live>span{width:6px;height:6px;border-radius:50%;background:#36d6d0;box-shadow:0 0 8px #36d6d066}
-.project-card--tutor .voice-preview__conversation{display:grid;grid-template-columns:44px minmax(0,1fr) 44px;align-items:center;gap:.75rem}
-.project-card--tutor .voice-preview__participant{display:grid;justify-items:center;gap:.35rem;color:var(--subtle);font-family:Inter,"Segoe UI",sans-serif;font-size:.55rem}
-.project-card--tutor .voice-preview__icon{display:grid;width:30px;height:30px;place-items:center;border:1px solid var(--line);border-radius:50%;background:rgba(54,214,208,.08);color:#36d6d0}
-.project-card--tutor .voice-preview__participant--tutor .voice-preview__icon{background:rgba(47,140,255,.1);color:var(--color-primary)}
-.project-card--tutor .voice-preview__icon svg{width:15px;height:15px}
-.project-card--tutor .voice-preview__wave{display:flex;min-width:0;height:42px;align-items:center;justify-content:center;gap:3px}
-.project-card--tutor .voice-preview__wave span{display:block;width:2px;flex:0 0 2px;border-radius:99px;background:linear-gradient(to top,rgba(54,214,208,.52),rgba(47,140,255,.88));opacity:.78;transform:scaleY(.35);transform-origin:center;animation:waveform 1.2s ease-in-out infinite}
-.project-card--tutor .voice-preview__wave span:nth-child(3n){height:23px;animation-delay:.12s}.project-card--tutor .voice-preview__wave span:nth-child(4n){height:12px;animation-delay:.2s}.project-card--tutor .voice-preview__wave span:nth-child(5n){height:29px;animation-delay:.28s}.project-card--tutor .voice-preview__wave span:nth-child(2n){height:18px;animation-delay:.08s}.project-card--tutor .voice-preview__wave span:nth-child(7n){height:9px;animation-delay:.34s}
-.project-card--tutor .voice-preview__caption{display:flex;align-items:center;justify-content:center;gap:.5rem;color:var(--subtle);font-family:Inter,"Segoe UI",sans-serif;font-size:.58rem;letter-spacing:.035em}
-.project-card--tutor .voice-preview__caption i{width:2px;height:2px;border-radius:50%;background:var(--color-primary)}
-@media(max-width:640px){.project-card--tutor .project-card-art{padding:.75rem .75rem 0}.project-card--tutor .project-preview--voice{height:10.9rem;min-height:10.9rem}}
-@media(prefers-reduced-motion:reduce){.project-card--tutor .voice-preview__wave span{animation:none}}
+.project-card--verto .project-card-art{width:100%;padding:1rem 1rem 0}
+.project-card--verto .project-preview--verto{display:flex;width:100%;height:11.75rem;min-height:11.75rem;flex-direction:column;justify-content:space-between;overflow:hidden;margin:0;padding:.9rem 1rem .75rem;border:1px solid var(--line);border-radius:.7rem;background:radial-gradient(ellipse at 50% 65%,rgba(47,140,255,.08),transparent 60%),#0e1017;direction:ltr}
+.project-card--verto .verto-preview__topline{display:flex;align-items:center;justify-content:space-between;gap:.75rem;color:var(--subtle);font-family:Inter,"Segoe UI",sans-serif;font-size:.58rem;font-weight:600;letter-spacing:.055em;white-space:nowrap}
+.project-card--verto .verto-preview__live{display:inline-flex;align-items:center;gap:.45rem;color:var(--muted)}
+.project-card--verto .verto-preview__live>span{width:6px;height:6px;border-radius:50%;background:#36d6d0;box-shadow:0 0 8px #36d6d066}
+.project-card--verto .verto-preview__wave{display:flex;min-width:0;height:42px;align-items:center;justify-content:center;gap:3px}
+.project-card--verto .verto-preview__wave span{display:block;width:2px;flex:0 0 2px;height:18px;border-radius:99px;background:linear-gradient(to top,rgba(54,214,208,.52),rgba(47,140,255,.88));opacity:.78;transform:scaleY(.35);transform-origin:center;animation:waveform 1.2s ease-in-out infinite}
+.project-card--verto .verto-preview__wave span:nth-child(3n){height:28px;animation-delay:.12s}.project-card--verto .verto-preview__wave span:nth-child(4n){height:14px;animation-delay:.2s}.project-card--verto .verto-preview__wave span:nth-child(5n){height:32px;animation-delay:.28s}.project-card--verto .verto-preview__wave span:nth-child(2n){height:22px;animation-delay:.08s}.project-card--verto .verto-preview__wave span:nth-child(7n){height:10px;animation-delay:.34s}
+.project-card--verto .verto-preview__result{display:grid;gap:.28rem;min-width:0;padding:.48rem .65rem;border:1px solid rgba(54,214,208,.2);border-radius:.55rem;background:rgba(54,214,208,.06);direction:ltr}
+.project-card--verto .verto-preview__label{color:var(--subtle);font-family:Inter,"Segoe UI",sans-serif;font-size:.5rem;font-weight:700;letter-spacing:.08em}
+.project-card--verto .verto-preview__result p{margin:0;overflow:hidden;color:var(--text);font-size:.72rem;line-height:1.5;text-align:start;text-overflow:ellipsis;white-space:nowrap}
+.project-card--verto .verto-preview__caption{display:flex;align-items:center;justify-content:center;gap:.5rem;color:var(--subtle);font-family:Inter,"Segoe UI",sans-serif;font-size:.58rem;letter-spacing:.035em}
+.project-card--verto .verto-preview__caption i{width:2px;height:2px;border-radius:50%;background:var(--color-primary)}
+@media(max-width:640px){.project-card--verto .project-card-art{padding:.75rem .75rem 0}.project-card--verto .project-preview--verto{height:10.9rem;min-height:10.9rem}}
+@media(prefers-reduced-motion:reduce){.project-card--verto .verto-preview__wave span{animation:none}}

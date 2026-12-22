@@ -6,11 +6,13 @@ function staticHtmlAliases(): Plugin {
   const staticRoutes: Record<string, string> = {
     '/ar/': '/ar/index.html',
     '/projects/ai-ats-system/': '/projects/ai-ats-system/index.html',
+    '/projects/verto-arabic-asr/': '/projects/verto-arabic-asr/index.html',
     '/projects/ai-english-tutor/': '/projects/ai-english-tutor/index.html',
     '/projects/handwriting-ocr/': '/projects/handwriting-ocr/index.html',
     '/projects/lahzi/': '/projects/lahzi/index.html',
     '/projects/quran-recitation-ai/': '/projects/quran-recitation-ai/index.html',
     '/ar/projects/ai-ats-system/': '/ar/projects/ai-ats-system/index.html',
+    '/ar/projects/verto-arabic-asr/': '/ar/projects/verto-arabic-asr/index.html',
     '/ar/projects/ai-english-tutor/': '/ar/projects/ai-english-tutor/index.html',
     '/ar/projects/handwriting-ocr/': '/ar/projects/handwriting-ocr/index.html',
     '/ar/projects/lahzi/': '/ar/projects/lahzi/index.html',

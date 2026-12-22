@@ -83,12 +83,12 @@ const projects = [
     visual: 'lahzi' as const,
   },
   {
-    icon: GraduationCap,
-    title: 'AI English Tutor',
-    desc: 'A real-time AI English teacher you speak with naturally. It listens, responds aloud, and teaches through spoken conversation.',
-    url: '/projects/ai-english-tutor/',
-    tech: ['React', 'Python', 'LLM'],
-    visual: 'voice' as const,
+    icon: Mic,
+    title: 'Verto Arabic ASR',
+    desc: 'On-device transcription for Egyptian Arabic and mixed Arabic–English audio. Record or upload a clip in the browser and get text back while the audio stays on your device.',
+    url: '/projects/verto-arabic-asr/',
+    tech: ['Browser ASR', 'ONNX INT8', 'WebAssembly'],
+    visual: 'verto' as const,
   },
   {
     icon: FileText,
@@ -141,12 +141,12 @@ function ScaleIn({
 }
 
 /* ── Project Visual Previews ───────────────────────────────────────────── */
-function ProjectVisual({ type }: { type: 'voice' | 'scan' | 'doc' | 'ats' | 'lahzi' }) {
+function ProjectVisual({ type }: { type: 'verto' | 'scan' | 'doc' | 'ats' | 'lahzi' }) {
   const previewRef = useRef<HTMLDivElement>(null)
 
   useEffect(() => {
     const preview = previewRef.current
-    if (!preview || (type !== 'scan' && type !== 'voice')) return
+    if (!preview || (type !== 'scan' && type !== 'verto')) return
 
     if (!('IntersectionObserver' in window)) {
       preview.classList.add('is-visible')
@@ -179,34 +179,28 @@ function ProjectVisual({ type }: { type: 'voice' | 'scan' | 'doc' | 'ats' | 'lah
     )
   }
 
-  if (type === 'voice') {
+  if (type === 'verto') {
     return (
-      <div ref={previewRef} className="project-preview project-preview--voice" aria-hidden="true">
-        <div className="voice-preview__topline">
-          <span className="voice-preview__live"><span /> Live voice lesson</span>
-          <span className="voice-preview__mode">EN · REAL TIME</span>
+      <div ref={previewRef} className="project-preview project-preview--verto" aria-hidden="true">
+        <div className="verto-preview__topline">
+          <span className="verto-preview__live"><span /> On-device transcription</span>
+          <span className="verto-preview__mode">AR · INT8</span>
         </div>
-        <div className="voice-preview__conversation">
-          <div className="voice-preview__participant">
-            <span className="voice-preview__icon"><Mic size={15} /></span>
-            <span>You</span>
-          </div>
-          <div className="voice-preview__wave" aria-hidden="true">
-            {Array.from({ length: 21 }).map((_, i) => (
-              <span
-                key={i}
-                className="preview-wave-bar"
-                style={{ height: `${10 + Math.sin(i * 0.78) * 13}px`, animationDelay: `${i * 0.045}s` }}
-              />
-            ))}
-          </div>
-          <div className="voice-preview__participant voice-preview__participant--tutor">
-            <span className="voice-preview__icon"><GraduationCap size={15} /></span>
-            <span>AI tutor</span>
-          </div>
+        <div className="verto-preview__wave" aria-hidden="true">
+          {Array.from({ length: 29 }).map((_, i) => (
+            <span
+              key={i}
+              className="preview-wave-bar"
+              style={{ height: `${8 + Math.abs(Math.sin(i * 0.62)) * 22}px`, animationDelay: `${i * 0.04}s` }}
+            />
+          ))}
         </div>
-        <div className="voice-preview__caption">
-          <span>Listen</span><i /><span>Speak</span><i /><span>Learn</span>
+        <div className="verto-preview__result">
+          <span className="verto-preview__label">TRANSCRIPT</span>
+          <p lang="ar" dir="rtl">التفريغ بيحصل على جهازك</p>
+        </div>
+        <div className="verto-preview__caption">
+          <span>Record</span><i /><span>Transcribe</span><i /><span>Private</span>
         </div>
       </div>
     )
@@ -619,7 +613,7 @@ function App() {
                         <span className="text-primary text-sm font-medium flex items-center gap-1 shrink-0 group-hover:gap-2 transition-all">
                           {proj.title.startsWith('Lahzi')
                             ? 'Explore project'
-                            : proj.title === 'AI English Tutor' || proj.title === 'Handwriting OCR'
+                            : proj.title === 'Verto Arabic ASR' || proj.title === 'Handwriting OCR'
                             ? 'Try Demo'
                             : proj.title === 'AI ATS System'
                               ? 'Try System'

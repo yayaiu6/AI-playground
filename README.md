@@ -11,12 +11,13 @@ Most of my work is around AI engineering, backend development, and MLOps — par
 
 ## Projects
 
-### AI English Tutor
+### Verto Arabic ASR
 
-An AI tutor for practicing English through real-time spoken conversation. It listens, responds aloud, and teaches through voice rather than text chat.
+On-device browser transcription for Egyptian Arabic and mixed Arabic–English audio. Record or upload a 0.5–60 second clip and get text back while the audio stays on your device.
 
-[Live demo →](https://english-tutor.yahya-mahroof.site)
-[Case study →](https://yahya-mahroof.site/projects/ai-english-tutor/)
+[Live demo →](https://verto-arabic-asr.yahya-mahroof.site/)
+[Source →](https://github.com/yayaiu6/Verto-Arabic-ASR)
+[Case study →](https://yahya-mahroof.site/projects/verto-arabic-asr/)
 
 ### Handwriting OCR
 
@@ -35,7 +36,7 @@ An open-source speech recognition system for Quran recitation practice and track
 
 An experimental applicant tracking system that uses AI to assist with CV screening.
 
-[Live demo →](https://ats.yahya-mahroof.site/admin)
+[Live demo →](https://ats.yahya-mahroof.site)
 
 ## About this repository
 
